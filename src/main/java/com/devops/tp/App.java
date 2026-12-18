@@ -5,3 +5,4 @@ public class App {
         return "Bonjour Jenkins";
     }
 }
+// Test déclenchement automatique Jenkins Poll SCM
